@@ -80,5 +80,15 @@ export const projectsData: ProjectItem[] = [
   },
   tags: ['Java', 'Android SDK', 'MVVM', 'Room DB', 'Retrofit', 'LiveData', 'Glide', 'REST API'],
   githubUrl: 'https://github.com/vALPEREN00/MyLibrary',
+  },
+  {
+    id: 'rag-from-scratch',
+    title: 'RAG From Scratch - Hybrid Retrieval & Evaluation Pipeline',
+    description: {
+      TR: 'Çerçevesiz (framework-free) mimariyle sıfırdan geliştirilen; ChromaDB, BM25 + Reciprocal Rank Fusion (RRF), Gemini API ve Ragas metrikleriyle hibrit erişim, katı kaynak doğrulama ve Streamlit/Docker desteği sunan RAG hattı.',
+      EN: 'Production-grade, framework-free Retrieval-Augmented Generation pipeline built from first principles with ChromaDB, BM25 + Reciprocal Rank Fusion (RRF), Gemini API, Ragas evaluation, Streamlit UI, and Docker.'
+    },
+    tags: ['Python', 'RAG', 'ChromaDB', 'BM25', 'RRF', 'Gemini API', 'Ragas', 'Streamlit', 'Docker'],
+    githubUrl: 'https://github.com/vALPEREN00/rag-from-scratch',
   }
 ];
